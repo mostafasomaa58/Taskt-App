@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(const MyApp());
 }
+//  git config --global user.email "you@example.com"
+//  git config --global user.name "Your Name"
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
